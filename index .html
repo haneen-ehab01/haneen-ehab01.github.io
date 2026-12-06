@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1" />
+    <title>Haneen Ehab|Frontend Developer</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===== Splash ===== -->
+<div id="splash">
+    <div class="splash-icons"><span>&lt;/&gt;</span><span>&#9786;</span><span>&#9678;</span></div>
+    <h1>Welcome to my<br /><b>Portfolio Website</b></h1>
+    <p>Creating Websites That Feel Alive.</p>
+    <div class="url-pill"><span id="typed-url"></span><i class="caret"></i></div>
+    <div class="splash-line"></div>
+</div>
+
+<!-- ===== Header ===== -->
+<header class="nav">
+    <a href="#home" class="logo"><img src="image/WhatsApp Image 2026-12-06 at 3.32.56 PM.jpeg" alt="logo" /> Haneen Ehab</a>
+    <nav>
+        <a href="#home">HOME</a><a href="#about-sec" id="nav-about">ABOUT</a>
+        <a href="#showcase">SHOWCASE</a><a href="#contact">CONTACT</a>
+    </nav>
+    <span id="clock">--:--</span>
+</header>
+
+<main id="main">
+    <!-- ===== Hero ===== -->
+    <section id="home" class="hero">
+        <h1 class="hero-name">Haneen</h1>
+        <h2 class="hero-tag">Creating<br />Websites<br />That Feel<br />Alive.</h2>
+        <p class="hero-sub">Turning creative ideas into interactive and<br /><b>high-quality web experiences.</b></p>
+        <a class="btn pill small" href="#about-sec">"About"↗</a>
+    </section>
+
+    <!-- ===== Marquee ===== -->
+    <div class="marquee"><div class="track" id="track"></div></div>
+
+    <!-- ===== Intro ===== -->
+    <section id="about-sec" class="intro">
+        <span class="avail">● AVAILABLE FOR WORK</span>
+        <h2 class="big">Frontend<br /><span>Developer</span></h2>
+        <p class="lead">Building modern websites with clean, responsive,<br />elegant interfaces. Turning ideas and designs into<br />engaging digital experiences.</p>
+        <div class="chips"><span>Next.js</span><span>React.js</span><span>TypeScript</span><span>Tailwind CSS</span></div>
+        <div class="actions">
+            <button id="toggle-card" class="btn pill red">HIDE CARD</button>
+            <button id="open-about" class="btn pill">ABOUT ME</button>
+        </div>
+
+        <!-- hanging ID card -->
+        <div id="card" class="card-wrap">
+            <div class="lanyard"><span>Haneen</span><span>Haneen</span><span>Haneen</span></div>
+            <div class="id-card">
+            <img src="image/WhatsApp Image 2026-11-16 at 1.49.15 PM.jpeg" alt="Haneen" />
+            <div class="id-name">Name <i>Haneen Ehab</i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Showcase ===== -->
+    <section id="showcase" class="showcase">
+        <div class="divider">I Work With</div>
+        <h2 class="title">What I Work With</h2>
+        <div class="tabs" id="tabs">
+            <button data-tab="projects">Projects</button>
+            <button data-tab="certs">Certificates</button>
+            <button data-tab="tech" class="active">Tech Stack</button>
+        </div>
+
+        <div class="panel" id="certs">
+        <div class="cert-grid">
+            <a class="cert-card" href="c:\Users\hp\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\LocalState\sessions\1190B299FD0145B311B30A1DA9F97504043D3570\transfers\2026-49\M3aarf_Certificate (2).pdf" target="_blank">📄 HTML</a>
+            <a class="cert-card" href="certs/cert2.pdf" target="_blank">📄 Certificate 2</a>
+    </div>
+</div>
+</div>
+        <div class="panel active" id="tech">
+            <div class="divider">15 TECHNOLOGIES · DAILY STACK</div>
+            <div class="tech-grid" id="tech-grid"></div>
+        </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="contact">
+        <div class="contact-left">
+            <p>Have an idea, project, or collaboration in mind?<br />Send me a message and let’s create something clean,<br />modern, and impactful together.</p>
+            <div class="icon-row">
+            <a class="ico" href="mailto:haneen.ehab859.com" aria-label="Email">✉</a>
+            <a class="ico" href="https://wa.me/201212026716" target="_blank" aria-label="WhatsApp">☏</a>
+            </div>
+        </div>
+        <form id="msg-form" class="msg-card">
+            <h3>Send Message <small>DIRECT</small></h3>
+            <p class="hint">Your message opens directly in WhatsApp—no spam, just real connection.</p>
+            <input id="f-name" placeholder="Your Name" required />
+            <textarea id="f-msg" rows="4" placeholder="Write your message..." required></textarea>
+            <button class="send" type="submit">➤ SEND MESSAGE</button>
+            <p class="status"><i></i> Usually replies within a few hours</p>
+        </form>
+    </section>
+
+    <!-- ===== Footer ===== -->
+<footer>
+    <h4>FOLLOW ME</h4>
+    <div class="icon-row center">
+        <a class="ico" href="https://www.instagram.com/haneenehab981?cnvx=a29oNXdsb25rcTgx" aria-label="Instagram">instagram</a>
+        <a class="ico" href="https://github.com/haneen-ehab01" aria-label="GitHub">GitHub</a>
+        <a class="ico" href="https://t.me/haneen_ehab01" aria-label="Telegram">Telegram</a>
+        <a class="ico" href="https://www.facebook.com/share/1ABTALZTLd/" aria-label="Facebook">facebook</a>
+
+    </div>
+    <p class="copy">Copyright © 2026 All Rights Reserved | Created by <b>Haneen Ehab</b></p>
+</footer>
+</main>
+
+<!-- ===== About overlay ===== -->
+<div id="about" class="overlay">
+    <button id="close-about" class="btn pill small back">← Back</button>
+    <div class="about-card">
+        <h2><span id="about-title"></span><i class="caret"></i></h2>
+        <div class="about-body">
+            <p>Hi, I'm Haneen Ehab, a Frontend Developer.<br>
+            I turn designs into fast, accessible, great-looking interfaces that work smoothly on every device.
+            <br>I care about the small details, from animations to performance and user experience, and I try to make each project cleaner and better than the last.<br>
+            I work with [HTML, CSS, JavaScript, React...] and love learning new tools and building things that make a difference for people.<br>
+            Have an idea or a project? I'd love to hear about it: [haneen.ehab859@gmail.com].</p>
+        </div>
+    </div>
+    <a class="btn pill dl" href="resume.pdf" download>⬇ Download Resume</a>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
